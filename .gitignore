@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+dataset/
+.DS_Store
+
+models/random_forest.pkl
+models/decision_tree.pkl
+models/logistic_regression.pkl
+models/neural_network.pkl
+models/standard_scaler.pkl
+models/svm_model.pkl
